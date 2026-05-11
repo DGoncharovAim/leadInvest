@@ -3,7 +3,7 @@
     "type": "project",
     "description": "Test project",
     "require": {
-        "phpunit/phpunit": "^8.3"
+        "phpunit/phpunit": "^12.5"
     },
 
     "scripts": {
